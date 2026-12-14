@@ -1,0 +1,9 @@
+fastapi[standard]>=0.115,<1
+sqlalchemy[asyncio]>=2.0,<2.1
+asyncpg>=0.30
+python-dotenv
+aiosqlite
+httpx
+pydantic>=2.10
+reportlab>=4.2,<5
+pypdf>=5

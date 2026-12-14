@@ -1,0 +1,43 @@
+# Local credentials and key files
+.env
+.env.*
+!.env.example
+!.env.*.example
+.npmrc
+.pypirc
+.netrc
+secrets/
+credentials.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+
+# Python environments, caches and local data
+.venv/
+venv/
+env/
+.virtualenv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+
+# Frontend dependencies and generated output
+node_modules/
+.next/
+out/
+dist/
+build/
+coverage/
+.turbo/
+.vercel/
+*.log
+*.tsbuildinfo
