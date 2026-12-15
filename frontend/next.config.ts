@@ -1,10 +1,11 @@
-export default {
+import type { NextConfig } from "next";
+
+const backendUrl = (process.env.BACKEND_URL || "http://127.0.0.1:8011").replace(/\/$/, "");
+
+const config: NextConfig = {
   async rewrites() {
-    return [
-      {
-        source: "/api/:path*",
-        destination: "http://127.0.0.1:8011/api/:path*",
-      },
-    ];
+    return [{ source: "/api/:path*", destination: `${backendUrl}/api/:path*` }];
   },
 };
+
+export default config;
